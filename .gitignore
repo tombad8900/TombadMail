@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+app/build/
+keystore-backup/
+*.keystore
+*.jks
+tempmail-signing.properties

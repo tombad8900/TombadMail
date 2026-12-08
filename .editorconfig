@@ -1,0 +1,6 @@
+root = true
+
+[*.{kt,kts}]
+# Compose functions are UpperCamelCase by convention; the function-naming
+# rule conflicts with that, so it is disabled for this project.
+ktlint_standard_function-naming = disabled
